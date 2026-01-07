@@ -26,7 +26,7 @@ function buscaCortePorId(id) {
   }
   return "Corte não encontrado";
 }
-//console.log(buscaCortePorId(4));
+console.log(buscaCortePorId(4));
 
 function buscaBarbaPorId(id) {
   let barba = barbearia.barbas;
@@ -37,7 +37,7 @@ function buscaBarbaPorId(id) {
   }
   return "Barba  não encontrada";
 }
-//console.log(buscaBarbaPorId(4));
+console.log(buscaBarbaPorId(4));
 
 function verificaStatusBarbearia() {
   if (barbearia.estaAberto) {
@@ -45,19 +45,19 @@ function verificaStatusBarbearia() {
   }
   return "Estamos fechados";
 }
-//console.log(verificaStatusBarbearia());
+console.log(verificaStatusBarbearia());
 
 function retornaTodosCortes() {
   let listaDeCortes = barbearia.cortes;
   return listaDeCortes;
 }
-//console.log(retornaTodosCortes());
+console.log(retornaTodosCortes());
 
 function retornaTodasBarbas() {
   let listaDeBarbas = barbearia.barbas;
   return listaDeBarbas;
 }
-//console.log(retornaTodasBarbas());
+console.log(retornaTodasBarbas());
 
 function criaPedido(nomeCliente, corteId, barbaId) {
   let barbaEscolhida = buscaBarbaPorId(barbaId);
